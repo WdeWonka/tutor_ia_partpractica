@@ -1,0 +1,690 @@
+================================================================================
+RESUMEN COMPLETO DE PRESENTACIONES - INTELIGENCIA ARTIFICIAL
+Universidad Mariano Gálvez de Guatemala
+Catedrático: Ing. M. Sc. Richard David Ortiz Sasvin
+Sede: Guastatoya, El Progreso
+================================================================================
+
+
+================================================================================
+DOCUMENTO 1: INFOGRAFÍA - "Inteligencia Artificial: Evolución, Lógica e Impacto Transformador"
+================================================================================
+
+--- HITOS HISTÓRICOS: EL CAMINO HACIA LA INTELIGENCIA ---
+
+1950: El Test de Turing
+  Alan Turing propone que si una máquina se comporta en todos los aspectos como
+  inteligente, debe ser considerada inteligente, sentando las bases de los chatbots.
+
+1956: Nace el término "Inteligencia Artificial"
+  John McCarthy acuña el término durante la Conferencia de Dartmouth, donde
+  científicos como Minsky y Shannon establecen los lineamientos del campo.
+
+1967-1974: Los Primeros Sistemas Expertos
+  Creación de DENDRAL (análisis químico) y MTCIN (diagnóstico médico),
+  demostrando que las máquinas pueden manejar conocimiento especializado
+  mediante reglas.
+
+1982: El auge comercial
+  IBM y DEC implementan sistemas como R1 (XCDN) para configurar equipos
+  informáticos, comparando órdenes nuevas con datos históricos para
+  optimizar procesos.
+
+--- ARQUITECTURA DE LA IA: ¿CÓMO "PIENSA" UN AGENTE? ---
+
+El Modelo BDI (Creencias, Deseos, Intenciones):
+  Los agentes inteligentes operan bajo una estructura de creencias (información
+  del entorno), deseos (metas a alcanzar) e intenciones (planes de acción).
+
+Enfoque basado en Datos vs. Modelos:
+  La IA moderna prefiere el entrenamiento con datos en bruto y algoritmos que
+  aprenden patrones, en lugar de depender únicamente de ecuaciones diferenciales
+  complejas.
+
+Ontologías: Estandarización del Conocimiento:
+  Es fundamental definir categorías y relaciones en dominios específicos
+  (ej. medicina o finanzas) para que la IA pueda razonar con precisión.
+
+--- IMPACTO EN LA INDUSTRIA Y EL TRABAJO ---
+
+Salud y Seguridad Vial:
+  La IA mejora el diagnóstico médico al procesar volúmenes de datos insensables
+  para un humano y reduce accidentes viales mediante sistemas de conducción
+  asistida.
+
+Transformación del E-commerce:
+  Algoritmos de reconocimiento de imágenes y predicción de compras (ej. envío
+  anticipado de Amazon) están redefiniendo cómo se consume y se vende online.
+
+50% de aumento en efectividad publicitaria:
+  El uso de algoritmos de aprendizaje profundo en marketing permite detectar
+  el momento exacto de compra, optimizando drásticamente la inversión.
+
+--- COMPARATIVA DE LENGUAJES CLAVE PARA EL DESARROLLO DE IA ---
+
+LISP:    Procesamiento simbólico y sistemas expertos (1958).
+Prolog:  Programación lógica y cálculo de predicados.
+Python:  Estándar moderno para redes neuronales y ciencia de datos.
+R:       Análisis estadístico y modelado de datos.
+
+--- POR QUÉ NO DEBEMOS TEMER A LA IA ---
+
+Cita destacada: "Las máquinas siempre necesitarán humanos"
+
+Para que el servicio sea útil a las personas:
+  Se requieren diseñadores de experiencia humana, científicos de datos e
+  intérpretes que den sentido a las recomendaciones de la IA.
+
+Desplazamiento de Tareas, no de Personas:
+  La IA automatiza tareas monótonas de "cash office" (contabilidad, facturación),
+  liberando tiempo para que el humano se dedique a la estrategia y la creatividad.
+
+El Miedo es una Reacción al Cambio:
+  Al igual que en la Revolución Industrial, el temor actual es humano y natural;
+  el reto es la actualización del "workforce" para sobrevivir en la nueva era
+  tecnológica.
+
+
+================================================================================
+DOCUMENTO 2: PRESENTACIÓN - Unidad 5: Aprendizaje - Semana 10
+Inteligencia Artificial | Ingeniería de Sistemas
+================================================================================
+
+--- COMPETENCIAS DEL MÓDULO ---
+
+Saber Hacer (Procedimentales):
+  - Uso de Algoritmos: Implementar modelos de redes neuronales para resolver
+    problemas complejos.
+  - Codificación Lógica: Establecer el funcionamiento de redes y agentes en
+    entornos estructurados.
+  - Aplicación Matemática: Integrar cálculo y álgebra en el ajuste de redes
+    (pesos y sesgos).
+
+Saber Ser (Actitudinales):
+  - Identificación de Métodos: Reconocer y seleccionar métodos de IA según
+    el contexto.
+  - Visión Analítica: Asimilar abstracciones como perceptrones e incertidumbre.
+  - Evaluación Crítica: Comprender las implicaciones éticas del aprendizaje
+    automático.
+
+--- 6.1 APRENDIZAJE POR OBSERVACIÓN Y REFUERZO ---
+
+Concepto central:
+  El agente se vuelve competente interactuando en un entorno desconocido
+  mediante ensayo y error.
+
+Analogía práctica:
+  Funciona como el adiestramiento o los videojuegos: el algoritmo maximiza la
+  recompensa acumulada a largo plazo.
+
+Ciclo del agente (fórmula Q-Learning):
+  Q(s,a) <- Q(s,a) + α [r + γ max Q(s',a') - Q(s,a)]
+
+  Componentes del ciclo:
+  1. Agente    -> Observa estado
+  2. Acción    -> Ejecuta decisión
+  3. Entorno   -> Cambia estado
+  4. Recompensa -> Retroalimentación (vuelve al agente)
+
+--- 6.2 INTRODUCCIÓN A LAS REDES NEURONALES ARTIFICIALES (RNA) ---
+
+Inspiración biológica:
+  El cerebro fortalece conexiones por experiencia.
+  Componentes: Dendritas, Núcleo, Axón.
+
+Abstracción matemática:
+  Las RNA ajustan conexiones numéricas (pesos) mediante datos.
+  Fórmula: Σ(Xi * Wi) → función de activación f → salida Y
+
+Evolución del Aprendizaje:
+  1. Neurona McCulloch-Pitts: Modelo lógico fundacional.
+  2. El Perceptrón: Red de una capa; resultado binario.
+  3. Deep Learning: Análisis de Big Data sin reglas programadas.
+
+--- MODELADO DE REDES: ARQUITECTURA Y MATEMÁTICAS ---
+
+Capas de entrada:
+  Reciben datos crudos (ej. píxeles). Variables x1, x2... con pesos w1, w2...
+
+Proceso interno:
+  1. Suma Ponderada: z = Σ(xi · wi) + b
+  2. Función de Activación: a = activation(z)
+     Introduce no-linealidad para decidir si la neurona se enciende.
+
+Capa de salida:
+  Emite la predicción final: h_w(x)
+
+--- MODELADO DE REDES: ENTRENAMIENTO Y OPTIMIZACIÓN ---
+
+Objetivo core:
+  Encontrar los pesos (w) ideales para minimizar el error.
+  No se programan reglas, se ajustan parámetros.
+
+Proceso iterativo (4 pasos):
+  1. Propagación Adelante:   Los datos fluyen generando una predicción.
+  2. Función de Pérdida:     Calcula la diferencia matemática entre predicción
+                             y valor real.
+  3. Descenso de Gradiente:  Algoritmo de optimización para hallar el error
+                             mínimo.
+  4. Retropropagación (Backpropagation): El error viaja hacia atrás, ajustando
+                             los pesos iterativamente.
+
+--- APLICACIONES REALES DE REDES NEURONALES ---
+
+E-Commerce (Amazon):
+  - Análisis masivo de patrones mediante Big Data.
+  - Envío Anticipado: Algoritmos que predicen la decisión de compra antes de
+    que el usuario la ejecute.
+
+Vehículos Autónomos:
+  - Redes Convolucionales (CNN) reconocen señales y peatones.
+  - Aprendizaje puro basado en millones de imágenes, sin instrucciones
+    explícitas.
+
+Diagnóstico Médico:
+  - Detección de anomalías en imágenes de Resonancias Magnéticas.
+  - Medicina predictiva basada en análisis estadístico de expedientes clínicos.
+
+--- 6.3 ONTOLOGÍAS EN IA: ESTRUCTURANDO EL MUNDO ---
+
+Definición (Gruber, 1993):
+  "Una especificación formal y explícita de una conceptualización compartida.
+   El puente entre conocimiento humano y máquina."
+
+Estructura jerárquica (ejemplo):
+  Clase: Vehículo
+    └── Relación "es un" → Clase: Automóvil
+          ├── Propiedades: Marca, Color
+          ├── Axiomas: Reglas de consistencia
+          └── Instancia → Toyota XYZ (Objeto Concreto)
+
+--- 6.4 MANEJO DE LA INCERTIDUMBRE EN EL CONOCIMIENTO ---
+
+Lógica Rígida (Booleana):
+  Solo trabaja con 0 (OFF) o 1 (ON).
+  Insuficiente para el mundo real, donde la información suele estar incompleta,
+  ser ruidosa o dudosa.
+
+Razonamiento Probabilístico:
+  - Cuantifica grados de creencia frente a hechos inciertos.
+  - Utiliza Redes Bayesianas y Modelos de Markov para sistemas dinámicos.
+  - Ejemplo: Relación Enfermedad → Fiebre / Gripe (80% Probabilidad).
+
+--- AGENTES LÓGICOS Y LÓGICA DE PRIMER ORDEN ---
+
+Agente Lógico:
+  Diseña representaciones del mundo y razona deductivamente para tomar
+  decisiones óptimas.
+  Componentes: Base de Conocimiento ↔ Motor de Inferencia
+
+Lógica de Primer Orden (LPO):
+  Supera la lógica proposicional modelando Objetos, Propiedades y Relaciones
+  complejas.
+  Ejemplo: ∀x (TieneFiebre(x) → RequiereEvaluación(x))
+
+--- LABORATORIO: IDENTIFICACIÓN DE TIPOS DE APRENDIZAJE (Valor: 2 pts) ---
+
+Instrucciones: Identifique si el caso corresponde a aprendizaje Supervisado,
+No Supervisado o Por Refuerzo. Justifique brevemente.
+
+Caso 1: Brazo robótico aprende a ensamblar piezas probando movimientos y
+        recibiendo puntuación positiva solo si la pieza encaja.
+        → Tipo: Aprendizaje Por Refuerzo
+
+Caso 2: Algoritmo clasifica correos futuros tras recibir miles de correos
+        etiquetados manualmente como Spam o No Spam.
+        → Tipo: Aprendizaje Supervisado
+
+Caso 3: IA analiza horas de visualización de usuarios y agrupa perfiles afines
+        ocultos sin usar etiquetas previas.
+        → Tipo: Aprendizaje No Supervisado
+
+--- ASIGNACIÓN SEMANAL: INVESTIGACIÓN APLICADA ---
+
+Objetivo: Investigar aplicaciones actuales de Redes Neuronales en sectores
+          industriales.
+
+Entregables requeridos:
+  ✓ Reporte técnico (Mínimo 2 páginas).
+  ✓ Análisis de tres áreas de aplicación distintas (ej. Medicina, Finanzas,
+    Manufactura).
+  ✓ Identificar el tipo de red predominante (CNN, RNN, GAN, etc.) en cada área.
+  ✓ Referencias bibliográficas estrictas bajo normas APA.
+
+Parámetros de entrega:
+  Formato:       Documento PDF.
+  Fecha Límite:  Antes del inicio de la Semana 11.
+  Método:        Subir a la plataforma virtual UMG.
+
+
+================================================================================
+DOCUMENTO 3: PRESENTACIÓN - Lógica de Predicados y Agentes Inteligentes
+Unidad 4 - Semana 9: Estructurando el razonamiento de las máquinas.
+================================================================================
+
+--- COMPETENCIAS (LO QUE CONSTRUIREMOS HOY) ---
+
+SABER:
+  Comprender el diseño de un agente inteligente y dominar el lenguaje
+  matemático de la Lógica de Primer Orden.
+
+HACER:
+  Construir estructuras lógicas y resolver problemas utilizando mecanismos
+  de inferencia y código ejecutable en Prolog.
+
+SER:
+  Desarrollar una actitud crítica y analítica para modelar las mejores
+  soluciones lógicas ante entornos complejos.
+
+--- 4.1 ¿QUÉ SIGNIFICA RAZONAR LÓGICAMENTE? ---
+
+Arquitectura de un Agente Basado en Conocimiento:
+  Entorno → Sensores → [Motor de Inferencia + Base de Conocimientos] → Actuadores
+                              ↑_______________________________________________|
+                              (retroalimentación)
+
+  El cerebro del agente: Mantiene un estado interno, deduce implicaciones
+  lógicas y calcula la acción óptima.
+
+Conclusión clave:
+  Un Agente Basado en Conocimiento no solo reacciona a estímulos físicos;
+  utiliza la racionalidad para actuar según su comprensión del mundo.
+
+--- EL SALTO EVOLUTIVO DE LA LÓGICA ---
+
+Lógica Proposicional:
+  - Hechos monolíticos sin estructura interna.
+  - Ejemplo: P (Hace calor), Q (Busca sombra)
+  - Limitación: Requiere escribir reglas infinitas para describir mundos
+    con múltiples objetos.
+
+Lógica de Primer Orden (LPO):
+  - Objetos, Propiedades y Relaciones conectadas.
+  - Ejemplo: ∀x (Calor(x) → BuscaSombra(x))
+  - Permite generalizar sobre mundos complejos utilizando una sola regla
+    universal.
+
+Conclusión:
+  La IA requiere entender un mundo lleno de entidades relacionadas.
+  La LPO proporciona el lenguaje matemático exacto para hacerlo posible.
+
+--- 4.2 DESGLOSANDO EL LENGUAJE DEL AGENTE ---
+
+Ejemplo completo:
+  ∀x (Cynometra(x) ∧ TieneFoliolos(x, 2) → CynometraSanagaensis(x))
+
+Componentes:
+  - ∀x              = Cuantificador Universal: define el alcance lógico
+                      (Todo ∀ o Algunos ∃).
+  - Cynometra(x)    = Predicado: propiedades que posee el objeto o relaciones
+                      en las que participa.
+  - x               = Variable: el sujeto u objeto indeterminado.
+  - CynometraSanagaensis(x) = Constante: valores fijos, absolutos y específicos.
+  - ∧, →            = Conectivas Lógicas: operadores matemáticos que unen
+                      las premisas.
+
+--- HABLANDO DE TODO Y DE ALGO ---
+
+Cuantificador Universal (∀):
+  ∀x (PracticaDeporte(x) → Saludable(x))
+  "Para todo x." Representa reglas globales y verdades absolutas del entorno.
+
+Cuantificador Existencial (∃):
+  ∃x (Alumno(x) ∧ Aprobará(x))
+  "Existe al menos un x." Representa hechos específicos, individuos particulares
+  o excepciones.
+
+--- 4.3 LA INFERENCIA Y EL MOTOR DE UNIFICACIÓN ---
+
+Concepto:
+  El motor de inferencia cruza los hechos del mundo con las reglas lógicas.
+  La Unificación encuentra la sustitución exacta para que las variables encajen.
+
+Ejemplo de unificación:
+  Hecho:  Progenitor(Manuel, Ana)
+  Regla:  Progenitor(x, y) → Ancestro(x, y)
+  Unificador Más General (umg): {x / Manuel, y / Ana}
+  Resultado → Nueva Deducción: Ancestro(Manuel, Ana)
+
+--- ESTRATEGIAS DE RAZONAMIENTO ALGORÍTMICO ---
+
+Encadenamiento Hacia Adelante (Data-Driven):
+  Impulsado por los datos. El motor aplica reglas a los hechos iniciales,
+  empujando hacia adelante hasta expandir todas las conclusiones posibles.
+
+Encadenamiento Hacia Atrás (Goal-Driven):
+  Impulsado por objetivos. El motor comienza con una meta deseada y retrocede
+  lógicamente, buscando únicamente los caminos necesarios para demostrarla.
+
+Nota: Sistemas eficientes como Prolog utilizan el Encadenamiento Hacia Atrás
+para responder consultas lógicas sin saturar la memoria.
+
+--- VISUALIZANDO EL CÁLCULO LÓGICO (ÁRBOLES SLD) ---
+
+La máquina descompone un problema complejo probando sustituciones matemáticas
+en un árbol de búsqueda hasta encontrar la verdad.
+
+Ejemplo:
+  ?- natural(X).
+    ├── {X = 0}       → TRUE (Respuesta: X = 0)
+    └── {X = suc(X1)} → ?- natural(X1) → Sustituciones inválidas → FAIL (Backtrack)
+
+--- 4.4 DE LA LÓGICA A LA ACCIÓN: ARQUITECTURA BDI ---
+
+Para que un agente interactúe con el entorno, la lógica abstracta debe impulsar
+decisiones físicas ejecutables. El estándar de diseño es el Agente Intencional.
+
+Componentes BDI:
+  - Creencias (Beliefs):   Lo que el agente percibe del mundo actual
+                           (Hechos y Reglas LPO).
+  - Deseos (Desires):      Los estados ideales u objetivos que el agente está
+                           programado para alcanzar.
+  - Intenciones (Intentions): Los planes de acción estructurados y comprometidos
+                           para su ejecución física.
+
+Fórmula:
+  Creencias + Deseos → [Motor de Inferencia] → Intenciones Ejecutables
+
+--- PROLOG: LA LÓGICA DE PRIMER ORDEN COMO CÓDIGO ---
+
+Comparativa de sintaxis:
+
+  Sintaxis LPO:                      Sintaxis Prolog:
+  ∀x ∀y                              madre(X, Y) :-
+  (Mujer(x) ∧ Progenitor(x,y)    →       mujer(X),
+  Madre(x,y))                            progenitor(X,Y).
+
+Notas de conversión:
+  - Las variables inician con Mayúscula en Prolog.
+  - La coma (,) es el operador AND.
+  - La implicación se escribe al revés: Cuello :- Cabeza.
+
+--- EJERCICIO 1: TRADUCCIÓN AL IDIOMA DEL AGENTE ---
+
+Proceso de traducción:
+  1. Input de Lenguaje Natural: "Todos los alumnos aprobarán la materia."
+  2. Extracción de Predicados: Alumno(x), Aprobará(x)
+  3. Asignación Lógica:
+     - La palabra "Todos" requiere el Cuantificador Universal (∀).
+     - La relación causa-efecto requiere Implicación Condicional (→).
+  4. Output Máquina (LPO Formal): ∀x (Alumno(x) → Aprobará(x))
+
+--- EJERCICIO 2: RASTREO DE INFERENCIA EN ACCIÓN ---
+
+Base de Conocimientos:
+  1. humano(Elena).
+  2. madre(Juan, Elena).
+  3. humano(X) :- humano(Y), madre(X,Y).
+
+Consulta: ?- humano(Juan).
+
+Proceso de Resolución:
+  1. Sustitución inicial en Regla 3: X = Juan
+  2. El motor exige probar dos premisas: humano(Y) ∧ madre(Juan, Y)
+  3. Unificación de la segunda premisa con el Hecho 2: Y = Elena
+  4. Verificación recursiva de la primera premisa:
+     humano(Elena) ¿Existe? Sí, es el Hecho 1.
+
+  → Resultado de Inferencia: TRUE
+
+--- EL PLANO COMPLETO: EL ECOSISTEMA COGNITIVO ---
+
+Flujo completo del agente:
+  1. Input           → Sensores captan la percepción bruta del entorno.
+  2. Representación  → Los datos se formalizan en Lógica de Primer Orden (FOL).
+  3. Motor Algorítmico → Prolog aplica Unificación y Árboles de Búsqueda.
+  4. Arquitectura BDI → Filtrado lógico de Creencias a Deseos a Intenciones.
+  5. Output          → Actuadores ejecutan acciones racionales y justificables.
+
+Conclusión:
+  La Lógica de Predicados no es matemática abstracta. Es la infraestructura
+  cognitiva fundamental que permite a la Inteligencia Artificial comprender,
+  planificar y actuar en el mundo físico.
+
+--- RECURSOS PARA PROFUNDIZAR ---
+
+Literatura Base:
+  - "Inteligencia Artificial: Un Enfoque Moderno" (Russell & Norvig).
+  - Capítulo 7 (Agentes Lógicos), Capítulo 8 (LPO), Capítulo 9 (Inferencia).
+
+Misión de Laboratorio (Requisito Semana 9):
+  Diseña, codifica y compila un mínimo de 5 programas ejecutables en Prolog,
+  demostrando la aplicación del encadenamiento hacia atrás y la resolución
+  de consultas.
+
+
+================================================================================
+DOCUMENTO 4: PRESENTACIÓN - El Plano de una Mente Artificial
+Módulo 2: De la Búsqueda Ciega al Razonamiento Lógico (Semanas 7 a 11)
+================================================================================
+
+--- LA EVOLUCIÓN DEL AGENTE RACIONAL ---
+
+Semana 7: Exploración
+  Búsqueda Ciega. El agente explora su entorno físico de manera sistemática
+  mediante la fuerza bruta.
+
+Semana 8: Intuición
+  Búsqueda Informada. El agente desarrolla heurísticas para estimar distancias
+  y encontrar atajos hacia su objetivo.
+
+Semana 9: Lenguaje
+  Lógica de Predicados. El agente adquiere una sintaxis para representar
+  objetos, propiedades y verdades universales.
+
+Semanas 10-11: Deducción
+  Resolución en Prolog. El agente utiliza un motor de inferencia interno para
+  deducir nuevo conocimiento.
+
+--- SEMANA 7: LA ANATOMÍA DE UN PROBLEMA ---
+
+Para un agente inteligente, resolver un problema significa navegar
+matemáticamente por un Espacio de Estados.
+
+Componentes del problema:
+  1. Estado Inicial:      El punto de partida exacto del agente.
+  2. Acciones:            Los movimientos permitidos desde un estado dado.
+  3. Modelo de Transición: La regla que define el resultado de aplicar una
+                           acción específica en un estado.
+  4. Costo de Ruta:       La penalización numérica acumulada por cada paso
+                           dado, denotada como g(n).
+  5. Prueba de Meta:      La condición lógica que evalúa si el estado actual
+                           es la solución final.
+
+--- SEMANA 7: BÚSQUEDA CIEGA (NO INFORMADA) ---
+
+Búsqueda en Anchura (BFS):
+  - Completitud: Garantizada.
+  - Complejidad de Memoria: Alta (Crecimiento exponencial).
+  - Dinámica: Explora nivel por nivel de forma horizontal. Ideal para encontrar
+    el camino más corto, pero consume recursos masivos rápidamente.
+
+Búsqueda en Profundidad (DFS):
+  - Completitud: No garantizada (Riesgo de bucles infinitos).
+  - Complejidad de Memoria: Baja (Crecimiento lineal).
+  - Dinámica: Se sumerge ciegamente por una sola rama hasta el fondo.
+    Altamente eficiente en memoria, pero no garantiza la ruta más corta.
+
+--- SEMANA 8: EL PODER DE LA INTUICIÓN ---
+
+Comparativa: Búsqueda Ciega vs. Búsqueda Informada con Heurística
+
+Búsqueda Ciega:
+  Exploración Exhaustiva (Sin h(n)). La búsqueda se expande ciegamente en
+  todas direcciones, desperdiciando capacidad de cómputo.
+
+Búsqueda Informada con Heurística:
+  Exploración Dirigida. La búsqueda es atraída magnéticamente hacia el objetivo.
+
+Definición de heurística:
+  Una heurística es una técnica que busca soluciones buenas a un costo
+  computacional razonable. Se define matemáticamente como h(n): la distancia
+  estimada y optimista desde el estado actual hasta la meta.
+
+--- SEMANA 8: ALGORITMO A* Y BÚSQUEDA LOCAL ---
+
+Fórmula A*:
+  f(n) = g(n) + h(n)
+
+  Donde:
+  - f(n) = Costo Total Estimado: El faro maestro que guía al Algoritmo A*.
+  - g(n) = Costo Histórico: La realidad. El costo de la ruta exacta que el
+           agente ya caminó desde el inicio.
+  - h(n) = Costo Heurístico: La intuición. Lo que el agente estima que falta
+           por caminar hasta el objetivo.
+
+Ascenso de Colinas (Búsqueda Local):
+  Cuando el camino no importa, solo el destino. El agente evalúa únicamente
+  los nodos vecinos para alcanzar un máximo local, liberando la carga de
+  memoria histórica.
+
+--- EL LÍMITE DE LA BÚSQUEDA FÍSICA ---
+
+Un agente que solo busca rutas espaciales no comprende la estructura del mundo.
+No puede deducir reglas, manejar incertidumbre, ni inferir nuevos hechos a
+partir de la observación empírica.
+
+Conclusión:
+  Para que el agente adquiera una verdadera cognición, debemos equiparlo con
+  el poder del Lenguaje y la Lógica.
+  → Transición al Módulo de Lógica de Predicados (Semanas 9 a 11).
+
+--- SEMANA 9: LA EVOLUCIÓN DE LA LÓGICA ---
+
+Por qué la IA exige la Lógica de Primer Orden (LPO):
+
+Lógica Proposicional:
+  - Metáfora: Un interruptor rígido (ON/OFF).
+  - Ejemplo: P = "El coche es rojo."
+  - Limitación severa: Incapaz de indagar en la estructura interna. Si tenemos
+    mil coches, requerimos mil variables atómicas aisladas (P, Q, R...),
+    imposibilitando la generalización.
+
+Lógica de Primer Orden (LPO):
+  - Metáfora: Una lente semántica de alta resolución.
+  - Ejemplo: Color(Coche, Rojo)
+  - Ventaja Evolutiva: Permite expresar verdades universales sobre objetos,
+    atributos y relaciones. Introduce cuantificadores (∀, ∃) y variables,
+    otorgando a la IA la capacidad de generalizar y estructurar el conocimiento
+    del universo.
+
+--- SEMANA 9: LA ANATOMÍA DE UNA SENTENCIA LPO ---
+
+Ejemplo: ∀x (Cynometra(x) → Arbol(x))
+
+Desglose semántico:
+  - ∀x         = Cuantificador Universal: significa "Para todo..."
+                 Define el alcance absoluto de la afirmación en el universo.
+  - x          = Variable de Individuo: elemento x en el universo de discurso.
+  - Cynometra  = Predicado: atributos categóricos o propiedades estructurales
+                 asignadas a la variable.
+  - →          = Conectiva Condicional: el puente de la implicación lógica
+                 "...si es [A], entonces es [B]..."
+
+  Traducción Semántica:
+  "Para todo elemento x, si x pertenece a la especie Cynometra, entonces
+   x es un Árbol."
+
+--- SEMANA 10: BIENVENIDOS A PROLOG ---
+
+Programación Lógica: La traducción directa del razonamiento humano a
+sintaxis computacional.
+
+Lógica Cognitiva Humana:
+  - Manuel es un hombre. (Una verdad absoluta)
+  - Manuel es el progenitor de Ana. (Un hecho relacional)
+  - Regla Universal: Alguien es padre si es hombre y es progenitor.
+
+Sintaxis en Prolog:
+  hombre('Manuel').
+  progenitor('Manuel', 'Ana').
+  padre(X, Y) :- hombre(X), progenitor(X, Y).
+
+El Cambio de Paradigma:
+  En Prolog, no escribimos los pasos secuenciales para resolver un problema
+  (paradigma imperativo). Declaramos axiomas y reglas lógicas, y delegamos
+  al motor de inferencia la tarea matemática de deducir la respuesta.
+
+--- SEMANA 10: EL MOTOR DE INFERENCIA (UNIFICACIÓN) ---
+
+¿Cómo conecta Prolog matemáticamente las preguntas con las respuestas?
+
+Ejemplo completo:
+  1. La Consulta (Query):
+     ?- padre(X, 'Ana').
+     (¿Existe alguien que sea padre de Ana?)
+
+  2. El Emparejamiento:
+     El motor rastrea su memoria y localiza la regla:
+     padre(X, Y) :- hombre(X), progenitor(X, Y).
+
+  3. La Sustitución (Θ):
+     Las piezas encajan mediante unificación matemática:
+     X ↔ 'Manuel', Y ↔ 'Ana'
+
+  Resultado Deducido: X = 'Manuel'
+
+--- SEMANA 11: EL ÁRBOL DE RESOLUCIÓN SLD Y EL RETROCESO ---
+
+La mecánica interna del 'Backtracking' frente al fracaso lógico:
+
+1. Exploración Evaluativa:
+   Prolog evalúa la lista de objetivos de izquierda a derecha de forma
+   secuencial, ramificando el árbol de conocimiento.
+
+2. La Contradicción (Fail):
+   Si el motor choca contra una contradicción lógica o una ausencia total de
+   hechos que sustenten la premisa, esa rama muere computacionalmente.
+
+3. El Retroceso (Backtracking):
+   Mecánica clave: El motor rebobina instantáneamente su estado de memoria
+   hasta el último nodo donde tuvo múltiples opciones (punto de elección),
+   y procede a explorar la siguiente ruta alternativa.
+
+--- SEMANA 11: CONTROLANDO A PROLOG ---
+
+Operadores avanzados: Poda de árboles y Estructuras de Datos.
+
+Controlando el Árbol de Búsqueda: El Corte (!)
+  El operador de Corte (!) poda permanentemente el árbol de búsqueda.
+  Le dicta al motor: "Si el flujo de ejecución llegó hasta aquí, bloquea el
+  backtracking y confía en esta única respuesta."
+  Este operador aumenta drásticamente la eficiencia computacional.
+
+Estructuras de Datos: Listas
+  La lista es la estructura de datos matriz en Prolog.
+  El motor procesa las listas dividiéndolas recursivamente a través de un
+  esquema dual: [Cabeza | Cola]
+  - Cabeza (Car): El primer elemento aislado.
+  - Cola (Cdr): Una lista que contiene el resto absoluto de los elementos.
+
+--- SÍNTESIS: EL GRAN MOMENTO 'AHA!' ---
+
+Unificando los pilares de la cognición artificial:
+
+  El diseño de la mente artificial es un círculo arquitectónico perfecto.
+  ¿Qué es en realidad el sofisticado motor de inferencia SLD de Prolog?
+  Es fundamentalmente un algoritmo clásico de Búsqueda en Profundidad (DFS)
+  aplicado sobre un Espacio de Estados de Conocimiento.
+
+Equivalencias clave:
+  - Nodos del laberinto espacial (Semana 7) = Reglas y Hechos de la base
+    de conocimiento (Semana 11).
+  - Caminos físicos sin salida = Contradicciones lógicas (Fails).
+  - Exploración de nuevas rutas = Retroceso automático (Backtracking).
+
+--- EL CIMIENTO ESTÁ LISTO ---
+
+Con algoritmos de búsqueda para navegación espacial y lógica de predicados
+para el razonamiento deductivo puro, hemos finalizado la arquitectura central
+del Agente Racional.
+
+El próximo paso evolutivo:
+  ¿Qué sucede cuando las reglas no se programan, sino que la máquina las
+  descubre por sí sola a partir de los datos?
+
+  → Bienvenidos al Módulo 3: Redes Neuronales y Machine Learning.
+
+================================================================================
+FIN DEL DOCUMENTO
+================================================================================
